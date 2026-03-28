@@ -1,0 +1,86 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    background-color: #FDFBFA;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+.main-container {
+    max-width: 1000px;
+    width: 100%;
+}
+
+/* Header */
+.header { text-align: center; margin-bottom: 40px; }
+.avatar-circle {
+    width: 150px;
+    height: 150px;
+    background-color: #FDE2D9;
+    border-radius: 50%;
+    margin: 0 auto 15px;
+    border: 4px solid white;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.avatar-circle img { width: 100%; height: 100%; object-fit: cover; }
+.accent { color: #FF7E5F; }
+.social-icons { margin-top: 10px; color: #555; letter-spacing: 5px; }
+
+/* Sobre mí */
+.about-section { text-align: center; margin-bottom: 40px; }
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 20px;
+    border: 1px solid #eee;
+    margin-top: 10px;
+    color: #444;
+}
+
+/* DISEÑO DE COLUMNAS (Habilidades y Proyectos) */
+.columnas-flex {
+    display: flex;
+    gap: 40px;
+}
+.columna { flex: 1; }
+
+/* Barras de progreso */
+.skill-info { display: flex; justify-content: space-between; font-weight: bold; margin-bottom: 5px; }
+.progress-bar { background: #eee; height: 10px; border-radius: 10px; }
+.fill { background: #1ABC9C; height: 100%; border-radius: 10px; }
+
+/* Tarjetas de Proyectos */
+.project-card { border-radius: 20px; padding: 25px; margin-top: 15px; position: relative; }
+.orange-bg { background: #FFF2ED; border: 1px solid #FFDED3; }
+.purple-bg { background: #F5F3FF; border: 1px solid #E9E4FF; }
+.tag { background: white; padding: 3px 8px; border-radius: 6px; font-size: 10px; font-weight: bold; }
+
+/* Footer */
+.contact-footer {
+    text-align: center;
+    margin-top: 50px;
+    padding: 30px;
+    background: white;
+    border-radius: 25px;
+    border: 1px solid #eee;
+}
+.btn-main {
+    background: #FF6B4A;
+    color: white;
+    border: none;
+    padding: 15px 50px;
+    border-radius: 12px;
+    margin-top: 20px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Responsivo para celulares */
+@media (max-width: 768px) {
+    .columnas-flex { flex-direction: column; }
+}
